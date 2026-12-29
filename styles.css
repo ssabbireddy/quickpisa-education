@@ -3,3 +3,36 @@
 @media(max-width:760px){.nav-shell{flex-wrap:wrap;padding:12px 16px}.menu-toggle{display:block;background:#edf5ff;color:#12519d;border:0;border-radius:9px;padding:7px 12px;margin-left:auto}.nav-shell nav{display:none;order:3;width:100%;gap:0;flex-direction:column;align-items:stretch}.nav-shell nav.open{display:flex}.nav-shell nav a{padding:10px;font-size:14px;border-top:1px solid var(--line)}.brand-mark{width:39px;height:39px}.account{order:2}.container{padding:21px 15px 45px}.hero{grid-template-columns:1fr;padding:26px 22px;border-radius:20px}.hero h1{font-size:36px;letter-spacing:-1.5px}.hero p{font-size:15px}.hero-visual{min-height:210px}.illustration{width:min(90%,310px);padding:17px}.trust,.tiles,.grid,.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.trust div{padding:12px;gap:8px}.trust div:last-child{grid-column:1/-1}.layout{grid-template-columns:1fr}.section{margin-top:29px}.panel{padding:18px}.field-row{grid-template-columns:1fr;gap:0}.tile,.card{padding:17px}.tile h3,.card h3{font-size:17px}.footer-inner{padding:25px 15px}.card .actions .btn{width:100%}}
 @media(max-width:390px){.account{width:100%;justify-content:flex-start}.tiles,.grid{grid-template-columns:1fr}.trust{grid-template-columns:1fr}.trust div:last-child{grid-column:auto}.filters{flex-direction:column;align-items:stretch}.filters select{max-width:none}.hero h1{font-size:30px}.stat-grid{grid-template-columns:1fr}}
 @media print{header,.demo-banner,footer,.print-hide,.breadcrumb{display:none!important}body{background:#fff}.container{padding:0;min-height:0}.panel{border:0;box-shadow:none}.receipt{max-width:100%}}
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.brand > span {
+    display: none;
+}
+
+.brand::before {
+    content: "";
+    display: block;
+    width: 180px;
+    height: 55px;
+    background: url("quickpisa-logo.png")
+                center / contain no-repeat;
+}
+
+.brand::after {
+    content: "EDUCATION";
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #123456;
+}
+
+@media (max-width: 600px) {
+    .brand::before {
+        width: 135px;
+        height: 42px;
+    }
+}
